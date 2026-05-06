@@ -1,0 +1,109 @@
+<!-- Student name: Preston Crawford -->
+<!-- File name: survey.html -->
+<!-- Date: 12/6/2024 -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Take our survey to help us improve Crawford's Custom Clothing and your shopping experience.">
+    <title>Crawford's Custom Clothing - Survey</title>
+    <link rel="stylesheet" href="css/final.css">
+</head>
+<body>
+
+    <header>
+        <h1>Crawford's Custom Clothing</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="survey.html" class="active">Survey</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="survey-form">
+            <h2>Customer Survey</h2>
+            <p>We value your feedback! Please take a moment to share your thoughts and help us improve your shopping experience.</p>
+            <form action="survey.html" method="post">
+                <!-- Personal Details -->
+                <fieldset>
+                    <legend>Personal Details</legend>
+                    <label for="first-name">First Name:</label><br>
+                    <input type="text" id="first-name" name="first_name" placeholder="Your first name" required><br><br>
+
+                    <label for="last-name">Last Name:</label><br>
+                    <input type="text" id="last-name" name="last_name" placeholder="Your last name" required><br><br>
+
+                    <label for="phone">Phone:</label><br>
+                    <input type="tel" id="phone" name="phone" placeholder="123-456-7890" pattern="\d{3}[-]\d{3}[-]\d{4}" required><br><br>
+
+                    <label for="email">Email:</label><br>
+                    <input type="email" id="email" name="email" placeholder="example@example.com" required><br><br>
+
+                    <label for="date">Date:</label><br>
+                    <input type="date" id="date" name="date" required><br>
+                </fieldset>
+
+                <!-- Rate Our Service -->
+                <fieldset>
+                    <legend>Rate Our Service</legend>
+                    <p>How satisfied are you with your experience?</p>
+                    <label><input type="radio" name="satisfaction" value="Very Satisfied" required> Very Satisfied</label><br>
+                    <label><input type="radio" name="satisfaction" value="Satisfied"> Satisfied</label><br>
+                    <label><input type="radio" name="satisfaction" value="Neutral"> Neutral</label><br>
+                    <label><input type="radio" name="satisfaction" value="Dissatisfied"> Dissatisfied</label><br>
+                    <label><input type="radio" name="satisfaction" value="Very Dissatisfied"> Very Dissatisfied</label>
+                </fieldset>
+
+                <!-- Preferences -->
+                <fieldset>
+                    <legend>Preferences</legend>
+                    <label for="Preferences">What is your Favorite Item?</label><br>
+                    <textarea id="Preferences" name="Preferences" rows="4" cols="50" required></textarea><br>
+
+                    <label for="age-group">Age Group:</label>
+                    <select id="age-group" name="age_group">
+                        <option value="under-18">Under 18</option>
+                        <option value="18-25">18-25</option>
+                        <option value="26-35">26-35</option>
+                        <option value="36-50">36-50</option>
+                        <option value="50+">50+</option>
+                    </select>
+                </fieldset>
+
+                <!-- Feedback -->
+                <fieldset>
+                    <legend>Additional Feedback</legend>
+                    <label for="feedback">Tell us your thoughts:</label><br>
+                    <textarea id="feedback" name="feedback" rows="4" cols="50" required></textarea><br>
+
+                    <label for="rating">How likely are you to recommend us?</label><br>
+                    <input type="range" id="rating" name="rating" min="1" max="10" step="1"><br>
+                </fieldset>
+
+                <!-- Form Actions -->
+                <button type="submit">Submit</button>
+                <button type="reset">Reset</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <ul>
+            <li><a href="https://www.instagram.com" target="_blank"><img src="images/instagram_icon.png" alt="Instagram" width="40" height="40"></a></li>
+            <li><a href="https://www.facebook.com" target="_blank"><img src="images/facebook_icon.png" alt="Facebook" width="40" height="40"></a></li>
+            <li><a href="https://www.twitter.com" target="_blank"><img src="images/twitter_icon.png" alt="Twitter" width="40" height="40"></a></li>
+        </ul>
+        <p>Contact us: <a href="mailto:crawfordscc@email.com">crawfordscc@email.com</a> | 
+            Phone: (918) 555-1234 | Address: 123 Clothing St, Claremore, OK
+        </p>
+        <p>&copy; 2024 Crawford's Custom Clothing. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

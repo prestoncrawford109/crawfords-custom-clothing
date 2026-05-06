@@ -1,0 +1,429 @@
+/* Student name: Preston Crawford */
+/* File name: final.css */
+/* Date: 12/6/2024 */
+
+/* General Styling */
+body {
+    font-family: Calibri, sans-serif;
+    font-size: 16px;
+    background-color: #F5F5F5; /* Default background color */
+    color: #333333; /* Default text color */
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #D32F2F;
+    color: #FFFFFF;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    font-family: Arial, sans-serif;
+    font-size: 32px;
+    margin: 0;
+}
+
+nav ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+nav ul li {
+    display: inline;
+    margin-right: 15px;
+}
+
+nav ul li a {
+    color: #FFFFFF;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+    text-decoration: underline;
+}
+
+main {
+    padding: 20px;
+    margin-top: 20px;
+}
+
+/* Hero Section */
+.hero {
+    background-color: #FFFFFF;
+    text-align: center;
+    padding: 50px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.hero h2 {
+    font-size: 28px;
+    color: #D32F2F;
+}
+
+.hero p {
+    font-size: 18px;
+}
+
+.cta-button {
+    background-color: #D32F2F;
+    color: #FFFFFF;
+    padding: 10px 20px;
+    font-size: 18px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.cta-button:hover {
+    background-color: #C2185B;
+}
+
+.shop-heading {
+    text-align: center;
+    background-color: #F5F5F5;
+    padding: 20px;
+    margin: 20px auto;
+    border: 1px solid #D32F2F;
+    font-size: 2rem;
+    font-weight: bold;
+    max-width: 80%;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+	color: #D32F2F;
+}
+
+
+/* Featured Products Section */
+.featured-products {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 30px;
+}
+
+.product {
+    text-align: center;
+    width: 30%;
+}
+
+.product img {
+    width: 100%;
+    border-radius: 5px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.product p {
+    font-size: 18px;
+    margin-top: 10px;
+}
+
+.product button {
+    background-color: #D32F2F;
+    color: #FFFFFF;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+.product button:hover {
+    background-color: #C2185B;
+}
+
+/* About Us Section */
+.about-us {
+    background-color: #FFFFFF;
+    padding: 40px;
+    text-align: center;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.about-us h2 {
+    font-size: 28px;
+    color: #D32F2F;
+}
+
+.about-us p {
+    font-size: 18px;
+}
+
+/* About Us Images */
+.about-images {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 20px;
+    gap: 30px;
+}
+
+.about-images .image-item {
+    text-align: center;
+}
+
+.about-images img {
+    width: 100%;
+    max-width: 500px; /* Adjust the width as needed */
+    border-radius: 10px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.about-images p {
+    font-size: 16px;
+    margin-top: 10px;
+    color: #333;
+}
+
+@media (max-width: 768px) {
+    .about-images {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .about-images .image-item {
+        margin-bottom: 20px;
+    }
+}
+
+
+/* Survey Form Section */
+.survey-form {
+    background-color: #FFFFFF;
+    padding: 40px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-gap: 20px;
+    justify-items: center;
+}
+
+.survey-form h2 {
+    font-size: 28px;
+    color: #D32F2F;
+}
+
+.survey-form label {
+    font-size: 18px;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.survey-form textarea,
+.survey-form input,
+.survey-form select {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    margin-bottom: 20px;
+    border: 1px solid #CCCCCC;
+    border-radius: 5px;
+}
+
+.survey-form input[type="radio"],
+.survey-form input[type="checkbox"] {
+    margin-right: 5px;
+}
+
+.rating-group {
+    display: grid;
+    grid-template-columns: repeat(5, auto);
+    gap: 10px;
+    justify-items: center;
+}
+
+.survey-form input[type="radio"] {
+    margin: 0;
+}
+
+/* Button Styling */
+.survey-form button {
+    background-color: #D32F2F;
+    color: #FFFFFF;
+    padding: 10px 20px;
+    font-size: 18px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.survey-form button:hover {
+    background-color: #C2185B;
+}
+
+/* Footer Styling */
+footer {
+    background-color: #1A1A1A;
+    color: #FFFFFF;
+    padding: 20px;
+    text-align: center;
+}
+
+footer ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+footer ul li {
+    display: inline;
+    margin-right: 15px;
+}
+
+footer ul li a {
+    color: #FFFFFF;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+footer ul li a:hover {
+    text-decoration: underline;
+}
+
+footer p {
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+footer p a {
+    color: #D32F2F;
+    text-decoration: underline;
+}
+
+/* Media Queries for Responsive Design */
+@media (max-width: 768px) {
+    .featured-products {
+        flex-direction: center;
+        align-items: center;
+    }
+
+    .product {
+        width: 80%;
+        margin-bottom: 20px;
+    }
+
+    .hero {
+        padding: 30px;
+    }
+
+    .hero h2 {
+        font-size: 24px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .cta-button {
+        font-size: 16px;
+    }
+
+    footer ul li {
+        display: block;
+        margin: 10px 0;
+    }
+}
+
+/* Shop Products Section - Updated Layout */
+.shop-products .product-container {
+    display: flex;
+    gap: 20px; /* Adjust the space between products */
+    flex-wrap: wrap; /* Allows wrapping for smaller screens */
+    justify-content: center;
+}
+
+.shop-products .product {
+    flex: 1 1 150px; /* Reduces the minimum width of each product */
+    padding: 10px;
+    text-align: center;
+    border: 1px solid #ddd; /*add a border around each product */
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1); /* adds a shadow */
+    background-color: #fff;
+    max-width: 200px; /* Sets a maximum width to prevent products from getting too big */
+}
+
+.shop-products .product img {
+    max-width: 100%; /* Ensures images scale correctly */
+    height: auto;
+    border-radius: 5px; /* adds rounded corners to the image */
+}
+
+.shop-products .product p {
+    margin: 10px 0; /* Space between image, title, and price */
+    font-size: 16px; /* Smaller font size for product name and price */
+}
+
+/* Hover effect on products */
+.shop-products .product:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s ease;
+}
+
+//* Styling for Our Custom Designs and Our Blank Designs */
+.custom-designs, .blank-designs {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 50px 0;
+}
+
+.custom-designs .content, .blank-designs .content {
+    background-color: #fff;
+    padding: 40px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+    border-radius: 10px;
+    text-align: center;
+    max-width: 600px;
+    width: 100%;
+}
+
+.custom-designs h2, .blank-designs h2 {
+    font-size: 32px;
+    color: #D32F2F;
+}
+
+.custom-designs p, .blank-designs p {
+    font-size: 18px;
+    color: #555;
+}
+
+.custom-designs .cta-button, .blank-designs .cta-button {
+    background-color: #D32F2F;
+    color: #fff;
+    padding: 12px 24px;
+    font-size: 18px;
+    border-radius: 5px;
+    text-decoration: none;
+    margin-top: 20px;
+    display: inline-block;
+}
+
+.custom-designs .cta-button:hover, .blank-designs .cta-button:hover {
+    background-color: #C2185B;
+}
+
+
+/* Media Queries for Our Custom Designs and Blank Designs */
+@media (max-width: 768px) {
+    .custom-designs, .blank-designs {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .custom-designs .content, .blank-designs .content {
+        padding: 30px;
+    }
+
+    .custom-designs h2, .blank-designs h2 {
+        font-size: 28px;
+    }
+
+    .custom-designs p, .blank-designs p {
+        font-size: 16px;
+    }
+
+    .custom-designs .cta-button, .blank-designs .cta-button {
+        font-size: 16px;
+    }
+}
